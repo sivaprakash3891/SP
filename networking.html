@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Networking | Sivaprakash M</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-content {
+            padding: 6rem 5%;
+            color: var(--text-muted);
+        }
+
+        .concept-card {
+            background: var(--bg-alt);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            border: 1px solid #2a1454;
+        }
+
+        .concept-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .back-btn {
+            margin-top: 2rem;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">S<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+        </ul>
+        <a href="index.html#contact" class="btn-primary">Hire me!</a>
+    </nav>
+
+    <header class="hero" style="min-height: 40vh; padding-bottom: 0;">
+        <div class="hero-content">
+            <h1>Networking <span class="highlight">Concepts</span></h1>
+            <p>Understanding the fundamental protocols and security measures that power the modern web.</p>
+        </div>
+    </header>
+
+    <section class="page-content">
+        <div class="concept-card">
+            <h3><i class="fas fa-network-wired"></i> Core Protocols (TCP/IP)</h3>
+            <p>In-depth knowledge of how the internet works, including the TCP/IP stack. Understanding the difference
+                between reliable connection-oriented communication (TCP) and faster connectionless communication (UDP).
+            </p>
+        </div>
+
+        <div class="concept-card">
+            <h3><i class="fas fa-globe"></i> HTTP & HTTPS</h3>
+            <p>The foundation of web communication. Understanding methods (GET, POST, etc.), status codes (200, 404,
+                500), headers, cookies, and the importance of SSL/TLS encryption for secure data transfer.</p>
+        </div>
+
+        <div class="concept-card">
+            <h3><i class="fas fa-search-dollar"></i> Network Analysis (Wireshark)</h3>
+            <p>Using tools like Wireshark to capture and inspect network traffic. This allows for deep debugging of
+                network issues, analyzing packet headers, and understanding data flow at a granular level.</p>
+        </div>
+
+        <div class="concept-card">
+            <h3><i class="fas fa-layer-group"></i> OSI Model</h3>
+            <p>Understanding the 7 layers of the OSI model (Physical, Data Link, Network, Transport, Session,
+                Presentation, Application) to troubleshoot network problems effectively by isolating the layer where the
+                issue is occurring.</p>
+        </div>
+
+        <a href="index.html#services" class="btn-outline back-btn"><i class="fas fa-arrow-left"></i> Back to
+            Services</a>
+    </section>
+
+    <footer>
+        <div class="logo">S<span>.</span></div>
+        <p class="copyright">© 2025 Sivaprakash M. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

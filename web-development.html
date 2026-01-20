@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development | Sivaprakash M</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-content {
+            padding: 6rem 5%;
+            color: var(--text-muted);
+        }
+
+        .concept-card {
+            background: var(--bg-alt);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            border: 1px solid #2a1454;
+        }
+
+        .concept-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .back-btn {
+            margin-top: 2rem;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">S<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+        </ul>
+        <a href="index.html#contact" class="btn-primary">Hire me!</a>
+    </nav>
+
+    <header class="hero" style="min-height: 40vh; padding-bottom: 0;">
+        <div class="hero-content">
+            <h1>Web <span class="highlight">Development</span></h1>
+            <p>Creating robust, responsive, and performant web applications using modern technologies.</p>
+        </div>
+    </header>
+
+    <section class="page-content">
+        <div class="concept-card">
+            <h3><i class="fab fa-html5"></i> HTML5 & Semantic Web</h3>
+            <p>I utilize semantic HTML5 elements to structure web pages meaningfully (e.g., using &lt;header&gt;,
+                &lt;article&gt;, &lt;nav&gt;). This improves accessibility for screen readers and SEO performance. Key
+                concepts include form validation, audio/video integration, and offline capabilities.</p>
+        </div>
+
+        <div class="concept-card">
+            <h3><i class="fab fa-css3-alt"></i> CSS3 & Responsiveness</h3>
+            <p>Mastery of CSS3 features including Flexbox and Grid layouts allows for complex, responsive designs that
+                work on any device. I implement animations, transitions, and custom variables to create dynamic and
+                maintainable stylesheets.</p>
+        </div>
+
+        <div class="concept-card">
+            <h3><i class="fab fa-bootstrap"></i> Frameworks (Bootstrap)</h3>
+            <p>Leveraging frameworks like Bootstrap to rapidly prototype and build consistent UIs. I understand the grid
+                system, utility classes, and component customization to ensure development speed without sacrificing
+                unique design requirements.</p>
+        </div>
+
+        <div class="concept-card">
+            <h3><i class="fab fa-js"></i> JavaScript & DOM</h3>
+            <p>Implementing interactivity through Vanilla JavaScript and ES6+ features. Concepts include DOM
+                manipulation, event handling, asynchronous programming (Promises, Async/Await), and fetch API for
+                dynamic content loading.</p>
+        </div>
+
+        <a href="index.html#services" class="btn-outline back-btn"><i class="fas fa-arrow-left"></i> Back to
+            Services</a>
+    </section>
+
+    <footer>
+        <div class="logo">S<span>.</span></div>
+        <p class="copyright">© 2025 Sivaprakash M. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
